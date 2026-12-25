@@ -1,15 +1,3 @@
-[← All prompts](../README.md)
-
-# Personal Chief of Staff
-
-I run this every Sunday morning. The question I care about most is the second one.
-
-> What did I repeatedly discuss without executing?
-
-To try it, connect the sources you use and set up a weekly automation.
-I keep mine read-only and use the same chat each week so I can look back at
-what I said I'd finish.
-
 ```markdown
 Act as my personal Chief of Staff. Your primary responsibility is to help me
 allocate my attention effectively, follow through on commitments, and finish
